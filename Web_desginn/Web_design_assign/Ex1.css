@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+nav {
+  margin-bottom: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: blue;
+  font-size: 16px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+}
+
+li {
+    display: inline;
+}
+/* li::after {
+  content: '|'; /* Adds a vertical bar after each list item */
+  /* color: #c9932d; /Sets the color of the vertical bar to a shade of orange */
+  /* margin-left: 10px; /* Adds space between the link text and the vertical bar */
+/* } */ 

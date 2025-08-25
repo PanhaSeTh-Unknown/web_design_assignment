@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background : url(Okiee.jpg) no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.profile-card {
+    max-width: 384px; 
+    width: 100%;
+    backdrop-filter: blur(10px);
+    border-radius: 16px; 
+    overflow: hidden;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05), 0 6px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.header-options {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 16px;
+    color: #9ca3af; 
+    font-size: 1.25rem; 
+    cursor: pointer;
+}
+
+
+.profile-pic-container {
+    position: relative;
+    width: 128px;
+    height: 128px;
+    margin: 0 auto 16px;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    border-radius: 9999px; 
+    object-fit: cover;
+    border: 4px solid #e5e7eb; 
+}
+
+.verified-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #38a169; 
+    border: 3px solid #fff;
+    padding: 4px;
+    border-radius: 9999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.verified-badge i {
+    color: #fff;
+    font-size: 0.75rem; 
+}
+
+
+.profile-details {
+    margin-bottom: 24px;
+}
+
+.profile-name {
+    font-size: 1.5rem; 
+    font-weight: 600;
+    color: #1f2937; 
+    margin: 0;
+}
+
+.profile-role {
+    color: #6b7280; 
+    font-weight: 500;
+    margin: 0;
+}
+
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 24px;
+    color: #374151;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-number {
+    font-size: 1.25rem; 
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.875rem; 
+}
+
+
+.profile-bio {
+    color: #4b5563;
+    font-size: 0.875rem; 
+    margin-bottom: 24px;
+    line-height: 1.625;
+}
+
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px; 
+    margin-bottom: 32px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px; 
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+.social-icon i {
+    font-size: 1rem;
+}
+
+
+.telegram { background-color: #0088cc; }
+.facebook { background-color: #1877f2; }
+.x-twitter { background-color: #000; }
+.instagram { background-color: #c13584; }
+
+
+.profile-button {
+    width: 100%;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 9999px; 
+    font-size: 1.125rem; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    cursor: pointer;
+    background-image: linear-gradient(to right, #06b6d4, #14b8a6); 
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(6, 182, 212, 0.4);
+}
+
+.profile-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.5);
+}
+div {
+    color: white;
+}
